@@ -470,6 +470,9 @@ def setup_monitors(config_file):
         if 'scale' in monitor_config:
             monitors[monitor].set_scale(monitor_config['scale'])
 
+        if 'extra' in monitor_config:
+            monitors[monitor].set_extra(monitor_config['extra'])
+
     # We need to find the upmost and leftmost monitor
     upmost_leftmost_monitor = get_upmost_leftmost_monitor(monitors)
 
